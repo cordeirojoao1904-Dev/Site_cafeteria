@@ -1,0 +1,5 @@
+PASTA DE IMAGENS
+Fotos do restaurante (.jpg). Nomes em minusculas, sem acento e sem espaco.
+Para trocar uma foto: salve a nova com o MESMO NOME e sobrescreva, ou
+informe o novo caminho em js/config.js, na parte "imagens". Ex.: "images/hero.jpg".
+Veja a tarefa 1 e a secao 7 (inventario) do GUIA-DE-EDICAO.md.
